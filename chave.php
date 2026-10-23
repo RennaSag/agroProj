@@ -410,11 +410,6 @@
         return;
       }
 
-      if (event.target.closest('#closeImageLightbox')) {
-        closeImageLightbox();
-        return;
-      }
-
       if (event.target.closest('#restartKey')) {
         reiniciarIdentificacao();
       }
@@ -424,6 +419,10 @@
       const lightbox = document.getElementById('imageLightbox');
       if (!lightbox || lightbox.hidden) return;
       if (event.target.closest('[data-lightbox-src]')) return;
+      if (event.target.closest('#closeImageLightbox')) {
+        closeImageLightbox();
+        return;
+      }
       if (event.target === lightbox) {
         closeImageLightbox(false);
       }
