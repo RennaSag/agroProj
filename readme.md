@@ -2,7 +2,9 @@
 
 Sistema web para classificação de insetos da Classe Insecta, desenvolvido como projeto acadêmico no **IF Goiano**. Permite que alunos identifiquem famílias de insetos por meio de chaves dicotômicas interativas, com painel administrativo completo para gerenciamento do conteúdo.
 
-**[Acesse o sistema](https://agroproj-plgg.onrender.com/)**
+**[Acesse o sistema](https://agroproj.rennasagcontato.workers.dev/)**
+
+O endereço antigo (`agroproj-plgg.onrender.com`) redireciona para o novo.
 
 ---
 
