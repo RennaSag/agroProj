@@ -176,3 +176,15 @@ INSERT INTO chave_passos (id, ordem_id, passo_numero, pergunta, opcao_sim_texto,
 SELECT setval('chave_passos_id_seq', (SELECT MAX(id) FROM chave_passos));
 
 COMMIT;
+
+-- --------------------------------------------------------
+-- Imagens enviadas pelo painel (antes ficavam no disco em uploads/insetos/).
+-- caminho é o mesmo valor gravado em ordens.imagem, familias.imagem, chave_passos.sim_imagem etc.
+
+CREATE TABLE IF NOT EXISTS uploads (
+  caminho varchar(255) PRIMARY KEY,
+  tipo varchar(100) NOT NULL,
+  tamanho integer NOT NULL,
+  dados bytea NOT NULL,
+  criado_em timestamp NOT NULL DEFAULT current_timestamp
+);

@@ -1,0 +1,9 @@
+# Copie para .dev.vars (nunca commitar) para rodar com `npm run dev`.
+# Em produção, cadastre cada um com: npx wrangler secret put NOME
+DATABASE_URL=postgresql://usuario:senha@host.neon.tech/neondb?sslmode=require
+# Qualquer texto aleatório longo. Gere com: node -e "console.log(crypto.randomBytes(32).toString('hex'))"
+SESSION_SECRET=
+SUAP_CLIENT_ID=
+SUAP_CLIENT_SECRET=
+# Opcional. Se vazio, usa <endereço do site>/admin/suap_callback.php
+SUAP_REDIRECT_URI=

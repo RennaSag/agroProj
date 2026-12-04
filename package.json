@@ -1,0 +1,31 @@
+{
+  "name": "agroproj",
+  "description": "Chave Entomológica (IF Goiano) - Cloudflare Worker + Neon",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "importar-imagens": "node scripts/importar-imagens.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RennaSag/agroProj.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/RennaSag/agroProj/issues"
+  },
+  "homepage": "https://github.com/RennaSag/agroProj#readme",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

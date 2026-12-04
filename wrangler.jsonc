@@ -1,0 +1,20 @@
+{
+  // Cloudflare Worker da Chave Entomológica (antes PHP no Render)
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agroproj",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "vars": {
+    "SUAP_BASE_URL": "https://suap.ifgoiano.edu.br"
+  },
+  // Segredos (npx wrangler secret put NOME): DATABASE_URL, SESSION_SECRET,
+  // SUAP_CLIENT_ID, SUAP_CLIENT_SECRET e, opcional, SUAP_REDIRECT_URI
+  "observability": { "enabled": true }
+}
